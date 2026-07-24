@@ -1,0 +1,1 @@
+# strokov-ai-interior
